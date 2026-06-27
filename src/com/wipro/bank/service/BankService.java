@@ -1,6 +1,6 @@
 package com.wipro.bank.service;
 import com.wipro.bank.acc.*;
-import com.wipro.bank.exception.BankValidationException;
+import com.wipro.bank.exception.*;
 public class BankService {
     public boolean validateData(float principal, int tenure, int age, String gender) {
         try {
